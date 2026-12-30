@@ -1,28 +1,28 @@
 {
   "schema": "housing_signal.v1",
-  "generated_at": "2026-12-30T21:15:16+09:00",
-  "key": "202610:202611",
-  "published_date": "2026.12.30",
+  "generated_at": "2026-12-31T08:48:39+09:00",
+  "key": "202611:202611",
+  "published_date": "2026.12.31",
   "campaign": "housing_signal_2612",
   "basis": {
-    "molit_ym": "202610",
-    "molit_label": "2026.10",
-    "molit_title": "‘26년 10월 주택통계",
-    "molit_posted": "2026-11-30",
+    "molit_ym": "202611",
+    "molit_label": "2026.11",
+    "molit_title": "‘26년 11월 주택통계",
+    "molit_posted": "2026-12-31",
     "rone_ym": "202611",
     "rone_label": "2026.11",
-    "mixed_months": true
+    "mixed_months": false
   },
-  "headline": "집값·전세 신호등 | 전국 유리 · 수도권·부산 관망 · 서울 주의",
+  "headline": "집값·전세 신호등 | 전국 유리 · 수도권·서울·부산 관망",
   "summary": {
     "provinces_total": 16,
     "sido_covered": 17,
     "counts": {
-      "g": 6,
-      "y": 9,
-      "r": 1
+      "g": 1,
+      "y": 15,
+      "r": 0
     },
-    "counts_text": "유리 6 · 관망 9 · 주의 1",
+    "counts_text": "유리 1 · 관망 15 · 주의 0",
     "note": "전남·광주는 ’26.7월 행정구역 개편으로 합산 공표(전남광주) — 17개 시·도를 16개 지역으로 표기",
     "grouped": {
       "전남광주": [
@@ -59,22 +59,22 @@
   "regions": {
     "전국": {
       "unsold": {
-        "cur": 67412,
-        "prev": 65941,
-        "chg": 1471,
+        "cur": 68901,
+        "prev": 67412,
+        "chg": 1489,
         "pct": 2.2,
         "level": "g",
         "grade": "유리"
       },
       "txn": {
-        "cur": 53721,
-        "prev": 48997,
-        "prev_year": 69718,
-        "mom_pct": 9.6,
-        "yoy_pct": -22.9,
-        "five_yr_pct": -4.6,
-        "level": "g",
-        "grade": "유리"
+        "cur": 52490,
+        "prev": 53721,
+        "prev_year": 61407,
+        "mom_pct": -2.3,
+        "yoy_pct": -14.5,
+        "five_yr_pct": 3.6,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 69.3,
@@ -83,28 +83,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 3,
+      "score": 2,
       "final_level": "g",
       "final_grade": "유리"
     },
     "수도권": {
       "unsold": {
-        "cur": 17190,
-        "prev": 18057,
-        "chg": -867,
-        "pct": -4.8,
+        "cur": 16566,
+        "prev": 17190,
+        "chg": -624,
+        "pct": -3.6,
         "level": "r",
         "grade": "주의"
       },
       "txn": {
-        "cur": 27509,
-        "prev": 25302,
-        "prev_year": 39644,
-        "mom_pct": 8.7,
-        "yoy_pct": -30.6,
-        "five_yr_pct": 7.0,
-        "level": "g",
-        "grade": "유리"
+        "cur": 27704,
+        "prev": 27509,
+        "prev_year": 27697,
+        "mom_pct": 0.7,
+        "yoy_pct": 0.03,
+        "five_yr_pct": 31.6,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 63.1,
@@ -113,26 +113,26 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 1,
+      "score": 0,
       "final_level": "y",
       "final_grade": "관망"
     },
     "서울": {
       "unsold": {
-        "cur": 796,
-        "prev": 996,
-        "chg": -200,
-        "pct": -20.1,
-        "level": "r",
-        "grade": "주의"
+        "cur": 811,
+        "prev": 796,
+        "chg": 15,
+        "pct": 1.9,
+        "level": "y",
+        "grade": "관망"
       },
       "txn": {
-        "cur": 7593,
-        "prev": 7318,
-        "prev_year": 15531,
-        "mom_pct": 3.8,
-        "yoy_pct": -51.1,
-        "five_yr_pct": -4.3,
+        "cur": 7599,
+        "prev": 7593,
+        "prev_year": 7570,
+        "mom_pct": 0.1,
+        "yoy_pct": 0.4,
+        "five_yr_pct": 28.0,
         "level": "y",
         "grade": "관망"
       },
@@ -143,28 +143,28 @@
         "level": "r",
         "grade": "주의"
       },
-      "score": -2,
-      "final_level": "r",
-      "final_grade": "주의"
+      "score": -1,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "부산": {
       "unsold": {
-        "cur": 6625,
-        "prev": 6928,
-        "chg": -303,
-        "pct": -4.4,
-        "level": "r",
-        "grade": "주의"
-      },
-      "txn": {
-        "cur": 3332,
-        "prev": 2883,
-        "prev_year": 4159,
-        "mom_pct": 15.6,
-        "yoy_pct": -19.9,
-        "five_yr_pct": -10.5,
+        "cur": 8391,
+        "prev": 6625,
+        "chg": 1766,
+        "pct": 26.7,
         "level": "g",
         "grade": "유리"
+      },
+      "txn": {
+        "cur": 2994,
+        "prev": 3332,
+        "prev_year": 4716,
+        "mom_pct": -10.1,
+        "yoy_pct": -36.5,
+        "five_yr_pct": -10.5,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 70.1,
@@ -187,20 +187,20 @@
   "provinces": {
     "서울": {
       "unsold": {
-        "cur": 796,
-        "prev": 996,
-        "chg": -200,
-        "pct": -20.1,
-        "level": "r",
-        "grade": "주의"
+        "cur": 811,
+        "prev": 796,
+        "chg": 15,
+        "pct": 1.9,
+        "level": "y",
+        "grade": "관망"
       },
       "txn": {
-        "cur": 7593,
-        "prev": 7318,
-        "prev_year": 15531,
-        "mom_pct": 3.8,
-        "yoy_pct": -51.1,
-        "five_yr_pct": -4.3,
+        "cur": 7599,
+        "prev": 7593,
+        "prev_year": 7570,
+        "mom_pct": 0.1,
+        "yoy_pct": 0.4,
+        "five_yr_pct": 28.0,
         "level": "y",
         "grade": "관망"
       },
@@ -211,28 +211,28 @@
         "level": "r",
         "grade": "주의"
       },
-      "score": -2,
-      "final_level": "r",
-      "final_grade": "주의"
+      "score": -1,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "부산": {
       "unsold": {
-        "cur": 6625,
-        "prev": 6928,
-        "chg": -303,
-        "pct": -4.4,
-        "level": "r",
-        "grade": "주의"
-      },
-      "txn": {
-        "cur": 3332,
-        "prev": 2883,
-        "prev_year": 4159,
-        "mom_pct": 15.6,
-        "yoy_pct": -19.9,
-        "five_yr_pct": -10.5,
+        "cur": 8391,
+        "prev": 6625,
+        "chg": 1766,
+        "pct": 26.7,
         "level": "g",
         "grade": "유리"
+      },
+      "txn": {
+        "cur": 2994,
+        "prev": 3332,
+        "prev_year": 4716,
+        "mom_pct": -10.1,
+        "yoy_pct": -36.5,
+        "five_yr_pct": -10.5,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 70.1,
@@ -247,22 +247,22 @@
     },
     "대구": {
       "unsold": {
-        "cur": 3569,
-        "prev": 3889,
-        "chg": -320,
-        "pct": -8.2,
-        "level": "r",
-        "grade": "주의"
-      },
-      "txn": {
-        "cur": 2082,
-        "prev": 1900,
-        "prev_year": 2660,
-        "mom_pct": 9.6,
-        "yoy_pct": -21.7,
-        "five_yr_pct": -1.3,
+        "cur": 3821,
+        "prev": 3569,
+        "chg": 252,
+        "pct": 7.1,
         "level": "g",
         "grade": "유리"
+      },
+      "txn": {
+        "cur": 1917,
+        "prev": 2082,
+        "prev_year": 3029,
+        "mom_pct": -7.9,
+        "yoy_pct": -36.7,
+        "five_yr_pct": -9.5,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 71.3,
@@ -277,20 +277,20 @@
     },
     "인천": {
       "unsold": {
-        "cur": 3393,
-        "prev": 3259,
-        "chg": 134,
-        "pct": 4.1,
-        "level": "g",
-        "grade": "유리"
+        "cur": 3284,
+        "prev": 3393,
+        "chg": -109,
+        "pct": -3.2,
+        "level": "r",
+        "grade": "주의"
       },
       "txn": {
-        "cur": 3327,
-        "prev": 3134,
-        "prev_year": 3272,
-        "mom_pct": 6.2,
-        "yoy_pct": 1.7,
-        "five_yr_pct": -11.5,
+        "cur": 3287,
+        "prev": 3327,
+        "prev_year": 3598,
+        "mom_pct": -1.2,
+        "yoy_pct": -8.6,
+        "five_yr_pct": 1.3,
         "level": "y",
         "grade": "관망"
       },
@@ -301,28 +301,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 2,
-      "final_level": "g",
-      "final_grade": "유리"
+      "score": 0,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "대전": {
       "unsold": {
-        "cur": 2153,
-        "prev": 2329,
-        "chg": -176,
-        "pct": -7.6,
+        "cur": 1997,
+        "prev": 2153,
+        "chg": -156,
+        "pct": -7.2,
         "level": "r",
         "grade": "주의"
       },
       "txn": {
-        "cur": 1535,
-        "prev": 1355,
-        "prev_year": 1537,
-        "mom_pct": 13.3,
-        "yoy_pct": -0.1,
-        "five_yr_pct": 3.5,
-        "level": "g",
-        "grade": "유리"
+        "cur": 1559,
+        "prev": 1535,
+        "prev_year": 1818,
+        "mom_pct": 1.6,
+        "yoy_pct": -14.2,
+        "five_yr_pct": 7.7,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 71.9,
@@ -331,26 +331,26 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 1,
+      "score": 0,
       "final_level": "y",
       "final_grade": "관망"
     },
     "울산": {
       "unsold": {
-        "cur": 1674,
-        "prev": 1728,
-        "chg": -54,
-        "pct": -3.1,
-        "level": "r",
-        "grade": "주의"
+        "cur": 1716,
+        "prev": 1674,
+        "chg": 42,
+        "pct": 2.5,
+        "level": "g",
+        "grade": "유리"
       },
       "txn": {
-        "cur": 1151,
-        "prev": 1216,
-        "prev_year": 1760,
-        "mom_pct": -5.3,
-        "yoy_pct": -34.6,
-        "five_yr_pct": -17.4,
+        "cur": 979,
+        "prev": 1151,
+        "prev_year": 1865,
+        "mom_pct": -14.9,
+        "yoy_pct": -47.5,
+        "five_yr_pct": -27.3,
         "level": "r",
         "grade": "주의"
       },
@@ -361,7 +361,7 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": -1,
+      "score": 1,
       "final_level": "y",
       "final_grade": "관망"
     },
@@ -375,12 +375,12 @@
         "grade": "관망"
       },
       "txn": {
-        "cur": 669,
-        "prev": 536,
-        "prev_year": 611,
-        "mom_pct": 24.8,
-        "yoy_pct": 9.5,
-        "five_yr_pct": 65.8,
+        "cur": 661,
+        "prev": 669,
+        "prev_year": 674,
+        "mom_pct": -1.2,
+        "yoy_pct": -1.9,
+        "five_yr_pct": -6.0,
         "level": "y",
         "grade": "관망"
       },
@@ -397,22 +397,22 @@
     },
     "경기": {
       "unsold": {
-        "cur": 13001,
-        "prev": 13802,
-        "chg": -801,
-        "pct": -5.8,
+        "cur": 12471,
+        "prev": 13001,
+        "chg": -530,
+        "pct": -4.1,
         "level": "r",
         "grade": "주의"
       },
       "txn": {
-        "cur": 16589,
-        "prev": 14850,
-        "prev_year": 20841,
-        "mom_pct": 11.7,
-        "yoy_pct": -20.4,
-        "five_yr_pct": 18.4,
-        "level": "g",
-        "grade": "유리"
+        "cur": 16818,
+        "prev": 16589,
+        "prev_year": 16529,
+        "mom_pct": 1.4,
+        "yoy_pct": 1.7,
+        "five_yr_pct": 41.6,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 66.7,
@@ -421,28 +421,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 1,
+      "score": 0,
       "final_level": "y",
       "final_grade": "관망"
     },
     "강원": {
       "unsold": {
-        "cur": 3024,
-        "prev": 2743,
-        "chg": 281,
-        "pct": 10.2,
-        "level": "g",
-        "grade": "유리"
+        "cur": 3070,
+        "prev": 3024,
+        "chg": 46,
+        "pct": 1.5,
+        "level": "y",
+        "grade": "관망"
       },
       "txn": {
-        "cur": 1730,
-        "prev": 1554,
-        "prev_year": 1821,
-        "mom_pct": 11.3,
-        "yoy_pct": -5.0,
-        "five_yr_pct": -24.0,
-        "level": "g",
-        "grade": "유리"
+        "cur": 1572,
+        "prev": 1730,
+        "prev_year": 1948,
+        "mom_pct": -9.1,
+        "yoy_pct": -19.3,
+        "five_yr_pct": -28.5,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 76.9,
@@ -451,26 +451,26 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 3,
-      "final_level": "g",
-      "final_grade": "유리"
+      "score": 0,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "충북": {
       "unsold": {
-        "cur": 1071,
-        "prev": 1158,
-        "chg": -87,
-        "pct": -7.5,
+        "cur": 983,
+        "prev": 1071,
+        "chg": -88,
+        "pct": -8.2,
         "level": "r",
         "grade": "주의"
       },
       "txn": {
-        "cur": 1736,
-        "prev": 1590,
-        "prev_year": 2119,
-        "mom_pct": 9.2,
-        "yoy_pct": -18.1,
-        "five_yr_pct": -27.1,
+        "cur": 1925,
+        "prev": 1736,
+        "prev_year": 2325,
+        "mom_pct": 10.9,
+        "yoy_pct": -17.2,
+        "five_yr_pct": -14.3,
         "level": "g",
         "grade": "유리"
       },
@@ -487,22 +487,22 @@
     },
     "충남": {
       "unsold": {
-        "cur": 11307,
-        "prev": 9209,
-        "chg": 2098,
-        "pct": 22.8,
-        "level": "g",
-        "grade": "유리"
+        "cur": 11259,
+        "prev": 11307,
+        "chg": -48,
+        "pct": -0.4,
+        "level": "y",
+        "grade": "관망"
       },
       "txn": {
-        "cur": 2492,
-        "prev": 2339,
-        "prev_year": 2498,
-        "mom_pct": 6.5,
-        "yoy_pct": -0.2,
-        "five_yr_pct": -16.8,
-        "level": "g",
-        "grade": "유리"
+        "cur": 2368,
+        "prev": 2492,
+        "prev_year": 2998,
+        "mom_pct": -5.0,
+        "yoy_pct": -21.0,
+        "five_yr_pct": -15.3,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 78.7,
@@ -511,28 +511,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 3,
-      "final_level": "g",
-      "final_grade": "유리"
+      "score": 0,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "전북": {
       "unsold": {
-        "cur": 1446,
-        "prev": 1611,
-        "chg": -165,
-        "pct": -10.2,
+        "cur": 1365,
+        "prev": 1446,
+        "chg": -81,
+        "pct": -5.6,
         "level": "r",
         "grade": "주의"
       },
       "txn": {
-        "cur": 1820,
-        "prev": 2114,
-        "prev_year": 2223,
-        "mom_pct": -13.9,
-        "yoy_pct": -18.1,
-        "five_yr_pct": -18.2,
-        "level": "r",
-        "grade": "주의"
+        "cur": 1741,
+        "prev": 1820,
+        "prev_year": 2278,
+        "mom_pct": -4.3,
+        "yoy_pct": -23.6,
+        "five_yr_pct": -19.7,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 78.1,
@@ -541,28 +541,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": -1,
+      "score": 0,
       "final_level": "y",
       "final_grade": "관망"
     },
     "전남광주": {
       "unsold": {
-        "cur": 3420,
-        "prev": 3454,
-        "chg": -34,
-        "pct": -1.0,
-        "level": "y",
-        "grade": "관망"
-      },
-      "txn": {
-        "cur": 3132,
-        "prev": 2721,
-        "prev_year": 3345,
-        "mom_pct": 15.1,
-        "yoy_pct": -6.4,
-        "five_yr_pct": -15.5,
+        "cur": 4027,
+        "prev": 3420,
+        "chg": 607,
+        "pct": 17.7,
         "level": "g",
         "grade": "유리"
+      },
+      "txn": {
+        "cur": 3016,
+        "prev": 3132,
+        "prev_year": 3577,
+        "mom_pct": -3.7,
+        "yoy_pct": -15.7,
+        "five_yr_pct": -16.0,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 78.3,
@@ -577,22 +577,22 @@
     },
     "경북": {
       "unsold": {
-        "cur": 5540,
-        "prev": 5722,
-        "chg": -182,
-        "pct": -3.2,
-        "level": "r",
-        "grade": "주의"
+        "cur": 5450,
+        "prev": 5540,
+        "chg": -90,
+        "pct": -1.6,
+        "level": "y",
+        "grade": "관망"
       },
       "txn": {
-        "cur": 2525,
-        "prev": 2152,
-        "prev_year": 2732,
-        "mom_pct": 17.3,
-        "yoy_pct": -7.6,
-        "five_yr_pct": -20.8,
-        "level": "g",
-        "grade": "유리"
+        "cur": 2256,
+        "prev": 2525,
+        "prev_year": 2919,
+        "mom_pct": -10.7,
+        "yoy_pct": -22.7,
+        "five_yr_pct": -22.8,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 79.0,
@@ -601,28 +601,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 1,
+      "score": 0,
       "final_level": "y",
       "final_grade": "관망"
     },
     "경남": {
       "unsold": {
-        "cur": 7124,
-        "prev": 5819,
-        "chg": 1305,
-        "pct": 22.4,
-        "level": "g",
-        "grade": "유리"
+        "cur": 6857,
+        "prev": 7124,
+        "chg": -267,
+        "pct": -3.7,
+        "level": "r",
+        "grade": "주의"
       },
       "txn": {
-        "cur": 3327,
-        "prev": 2871,
-        "prev_year": 3838,
-        "mom_pct": 15.9,
-        "yoy_pct": -13.3,
-        "five_yr_pct": -18.1,
-        "level": "g",
-        "grade": "유리"
+        "cur": 3315,
+        "prev": 3327,
+        "prev_year": 4794,
+        "mom_pct": -0.4,
+        "yoy_pct": -30.9,
+        "five_yr_pct": -18.0,
+        "level": "y",
+        "grade": "관망"
       },
       "ratio": {
         "cur": 78.8,
@@ -631,28 +631,28 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 3,
-      "final_level": "g",
-      "final_grade": "유리"
+      "score": 0,
+      "final_level": "y",
+      "final_grade": "관망"
     },
     "제주": {
       "unsold": {
-        "cur": 3226,
-        "prev": 3251,
-        "chg": -25,
-        "pct": -0.8,
-        "level": "y",
-        "grade": "관망"
-      },
-      "txn": {
-        "cur": 681,
-        "prev": 464,
-        "prev_year": 771,
-        "mom_pct": 46.8,
-        "yoy_pct": -11.7,
-        "five_yr_pct": 4.3,
+        "cur": 3356,
+        "prev": 3226,
+        "chg": 130,
+        "pct": 4.0,
         "level": "g",
         "grade": "유리"
+      },
+      "txn": {
+        "cur": 483,
+        "prev": 681,
+        "prev_year": 769,
+        "mom_pct": -29.1,
+        "yoy_pct": -37.2,
+        "five_yr_pct": -28.8,
+        "level": "r",
+        "grade": "주의"
       },
       "ratio": {
         "cur": 66.1,
@@ -661,9 +661,9 @@
         "level": "g",
         "grade": "유리"
       },
-      "score": 2,
-      "final_level": "g",
-      "final_grade": "유리"
+      "score": 1,
+      "final_level": "y",
+      "final_grade": "관망"
     }
   },
   "provinces_order": [
